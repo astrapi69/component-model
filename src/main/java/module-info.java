@@ -1,6 +1,6 @@
 module component.model.main
 {
-	requires lombok;
+	requires static lombok;
 	requires java.desktop;
 
 	exports io.github.astrapi69.component.model.check;
