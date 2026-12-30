@@ -21,6 +21,11 @@ CHANGED:
   `central-upload-repository`, `central-drop`, `publish` and `release` are gone; `make tag-release`
   refuses a SNAPSHOT version and asks for `CONFIRM=yes` (#17)
 
+FIXED:
+
+- an application on the module path starts without Lombok: the module descriptor required it at run time, although it
+  is needed at compile time only and no POM names it
+
 Version 2.1-SNAPSHOT
 -------------
 
